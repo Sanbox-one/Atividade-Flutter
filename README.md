@@ -1,6 +1,6 @@
-# ratterbank
+# <img src="./imagens/logo.png" width="40" alt="Ratmascote"> RatterBank <img src="./imagens/logo.png" width="40" alt="Ratmascote">
 
-A new Flutter project.
+A Flutter project for a digital bank. Currently, it only consists of the front-end. Beyond that, was used plugins, APIs, routes
 
 ## Getting Started
 
