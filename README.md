@@ -39,5 +39,10 @@ flutter run
 
 ---
 
+## 🛠️ Tech Stack & Features
+
+* **Framework:** Flutter (Front-end)
+* **Navigation:** Login, Home, Cotação, transferencia.
+* **APIs & Plugins:** Integrated external services and packages.
 
 hey!
